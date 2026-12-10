@@ -261,3 +261,11 @@ displayGoals();
 displayStudy();
 displayReminders();
 updateWater();
+// REGISTER SERVICE WORKER
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("LifeTrack is ready!"))
+      .catch(error => console.error("Service Worker error:", error));
+  });
+}
