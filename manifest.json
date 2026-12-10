@@ -11,37 +11,12 @@
   "theme_color": "#7568ed",
   "icons": [
     {
-      "src": "https://placehold.co/192x192/7568ed/ffffff.png?text=LT",
+      "src": "./file_0000000009d48211bfa8246bca0f3181.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "https://placehold.co/512x512/7568ed/ffffff.png?text=LT",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
-  ]
-}
-
-
-{
-  "name": "LifeTrack - Daily Planner",
-  "short_name": "LifeTrack",
-  "description": "Your daily goals, habits and reminders",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#f5f0ff",
-  "theme_color": "#8065e8",
-  "icons": [
-    {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "./icon-512.png",
+      "src": "./file_0000000009d48211bfa8246bca0f3181.png",
       "sizes": "512x512",
       "type": "image/png"
     }
