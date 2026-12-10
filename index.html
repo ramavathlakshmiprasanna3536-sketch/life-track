@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6c63ff">
+  <title>LifeTrack - My Daily Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+  <header>
+    <h1>🌸 LifeTrack</h1>
+    <p id="date"></p>
+    <button onclick="toggleLanguage()" id="langBtn">తెలుగు</button>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2 id="welcome">Welcome to your new day!</h2>
+      <p>Small steps every day create big changes.</p>
+    </section>
+
+    <section class="card">
+      <h2 id="goalTitle">🎯 Today's Goals</h2>
+      <div class="add-row">
+        <input id="goalInput" placeholder="Enter your goal">
+        <button onclick="addGoal()">Add</button>
+      </div>
+      <ul id="goalList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>📚 Study Planner</h2>
+      <input id="studyInput" placeholder="Enter study task">
+      <input id="studyTime" type="time">
+      <button onclick="addStudy()">Add Study Task</button>
+      <ul id="studyList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>💧 Water Tracker</h2>
+      <p>Glasses completed: <strong id="waterCount">0</strong></p>
+      <button onclick="addWater()">+ Add Glass</button>
+      <button onclick="resetWater()">Reset</button>
+    </section>
+
+    <section class="card">
+      <h2>🌱 Daily Habits</h2>
+      <div id="habits">
+        <label><input type="checkbox"> Wake up early</label>
+        <label><input type="checkbox"> Exercise</label>
+        <label><input type="checkbox"> Read a book</label>
+        <label><input type="checkbox"> Learn Python</label>
+        <label><input type="checkbox"> Sleep on time</label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>⏰ Reminder</h2>
+      <input id="reminderText" placeholder="Reminder message">
+      <input id="reminderTime" type="datetime-local">
+      <button onclick="addReminder()">Set Reminder</button>
+      <ul id="reminderList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>💖 Daily Motivation</h2>
+      <p id="quote">Believe in yourself. You can do it!</p>
+      <button onclick="newQuote()">New Quote</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ for a better life.</p>
+    <p>© 2026 LifeTrack</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
